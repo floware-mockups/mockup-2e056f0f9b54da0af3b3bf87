@@ -1,0 +1,301 @@
+{
+  "title": "Agenda eventi culturali della biblioteca",
+  "description": "Calendario di iniziative culturali con iscrizioni e disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "agenda-eventi",
+      "title": "Eventi in programma",
+      "description": "Consulta gli eventi in calendario e verifica i posti disponibili.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni confermate",
+          "value": "86"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "08/10/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Lettura",
+          "12",
+          "Iscrizioni aperte"
+        ],
+        [
+          "09/10/2026",
+          "18:00",
+          "Mappe immaginarie",
+          "Laboratorio",
+          "4",
+          "Quasi completo"
+        ],
+        [
+          "10/10/2026",
+          "16:30",
+          "Il piccolo planetario",
+          "Incontro",
+          "18",
+          "Iscrizioni aperte"
+        ],
+        [
+          "11/10/2026",
+          "17:30",
+          "Poesia in cortile",
+          "Lettura",
+          "0",
+          "Completo"
+        ],
+        [
+          "12/10/2026",
+          "15:00",
+          "Costruire un aquilone",
+          "Laboratorio",
+          "6",
+          "Quasi completo"
+        ],
+        [
+          "13/10/2026",
+          "18:30",
+          "Voci di Lumo",
+          "Incontro",
+          "9",
+          "Iscrizioni aperte"
+        ],
+        [
+          "14/10/2026",
+          "16:00",
+          "Fiabe in valigia",
+          "Lettura",
+          "21",
+          "Iscrizioni aperte"
+        ],
+        [
+          "15/10/2026",
+          "17:00",
+          "Piccoli editori",
+          "Laboratorio",
+          "7",
+          "Quasi completo"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili",
+        "Stato"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Elenco delle iscrizioni associate agli eventi, con il relativo esito.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "86"
+        },
+        {
+          "label": "Confermate",
+          "value": "78"
+        },
+        {
+          "label": "In attesa",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "08/10/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Nubi Ardel",
+          "Confermata"
+        ],
+        [
+          "09/10/2026",
+          "18:00",
+          "Mappe immaginarie",
+          "Vela Orin",
+          "Confermata"
+        ],
+        [
+          "10/10/2026",
+          "16:30",
+          "Il piccolo planetario",
+          "Lumo Sarel",
+          "In attesa"
+        ],
+        [
+          "11/10/2026",
+          "17:30",
+          "Poesia in cortile",
+          "Nubi Teren",
+          "Confermata"
+        ],
+        [
+          "12/10/2026",
+          "15:00",
+          "Costruire un aquilone",
+          "Vela Miro",
+          "Confermata"
+        ],
+        [
+          "13/10/2026",
+          "18:30",
+          "Voci di Lumo",
+          "Lumo Ceren",
+          "In attesa"
+        ],
+        [
+          "14/10/2026",
+          "16:00",
+          "Fiabe in valigia",
+          "Nubi Elen",
+          "Confermata"
+        ],
+        [
+          "15/10/2026",
+          "17:00",
+          "Piccoli editori",
+          "Vela Runi",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Esito"
+      ]
+    },
+    {
+      "id": "spazi-eventi",
+      "title": "Sale e capienza",
+      "description": "Verifica la sala assegnata e la capienza prevista per ciascun appuntamento.",
+      "metrics": [
+        {
+          "label": "Sale utilizzate",
+          "value": "3"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "148"
+        },
+        {
+          "label": "Eventi da allestire",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Sala",
+        "Capienza",
+        "Allestimento"
+      ],
+      "rows": [
+        [
+          "08/10/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Sala Lume",
+          "24",
+          "Pronto"
+        ],
+        [
+          "09/10/2026",
+          "18:00",
+          "Mappe immaginarie",
+          "Atelier Vela",
+          "18",
+          "Da preparare"
+        ],
+        [
+          "10/10/2026",
+          "16:30",
+          "Il piccolo planetario",
+          "Sala Nubi",
+          "32",
+          "Pronto"
+        ],
+        [
+          "11/10/2026",
+          "17:30",
+          "Poesia in cortile",
+          "Sala Lume",
+          "24",
+          "Pronto"
+        ],
+        [
+          "12/10/2026",
+          "15:00",
+          "Costruire un aquilone",
+          "Atelier Vela",
+          "18",
+          "Da preparare"
+        ],
+        [
+          "13/10/2026",
+          "18:30",
+          "Voci di Lumo",
+          "Sala Nubi",
+          "32",
+          "Pronto"
+        ],
+        [
+          "14/10/2026",
+          "16:00",
+          "Fiabe in valigia",
+          "Sala Lume",
+          "24",
+          "Pronto"
+        ],
+        [
+          "15/10/2026",
+          "17:00",
+          "Piccoli editori",
+          "Atelier Vela",
+          "18",
+          "Pronto"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Sala",
+        "Capienza",
+        "Allestimento"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
